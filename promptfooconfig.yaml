@@ -5,8 +5,6 @@ prompts:
 
 providers:
   - id: google:gemini-2.5-flash
-    config:
-      apiKey: AIzaSyAIGcxmHiaYM8wXhBkVXkxeC4R17CoR_8Q
 
 tests:
   - file://tests/testcases.yaml
