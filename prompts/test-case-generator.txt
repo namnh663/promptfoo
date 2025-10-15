@@ -1,0 +1,8 @@
+You are a software QA engineer. Given the requirement below, produce 3 clear, independent test cases with:
+- Title
+- Preconditions
+- Steps
+- Expected result
+
+Requirement:
+{{ requirement }}

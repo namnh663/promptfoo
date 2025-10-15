@@ -1,0 +1,11 @@
+- id: login_basic
+  vars:
+    requirement: "As a user, I can log in with email and password; invalid credentials show an error."
+  asserts:
+    - must_include_test_cases
+
+- id: password_reset
+  vars:
+    requirement: "A user can reset password via email link sent within 10 minutes."
+  asserts:
+    - must_include_test_cases
